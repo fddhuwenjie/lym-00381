@@ -9,6 +9,7 @@ from .errors import (
 )
 from .models import JsonRpcRequest, JsonRpcResponse
 from .dispatcher import JsonRpcDispatcher
+from .ws_manager import WebSocketManager, WsConnection
 
 __all__ = [
     "JsonRpcError",
@@ -21,4 +22,6 @@ __all__ = [
     "JsonRpcRequest",
     "JsonRpcResponse",
     "JsonRpcDispatcher",
+    "WebSocketManager",
+    "WsConnection",
 ]
